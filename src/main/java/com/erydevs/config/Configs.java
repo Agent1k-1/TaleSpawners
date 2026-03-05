@@ -68,13 +68,16 @@ public class Configs {
 
     private ParticleEffect createParticleEffect() {
         boolean enabled = config.getBoolean("settings.particles.enabled");
+        int intervalMin = config.getInt("settings.particles.interval-min", 10);
+        int intervalMax = config.getInt("settings.particles.interval-max", 20);
+        boolean checkPlayers = config.getBoolean("settings.particles.check-players", true);
         double offsetX = config.getDouble("settings.particles.offset-x");
         double offsetY = config.getDouble("settings.particles.offset-y");
         double offsetZ = config.getDouble("settings.particles.offset-z");
         int count = config.getInt("settings.particles.count");
         double speed = config.getDouble("settings.particles.speed");
 
-        return new ParticleEffect(enabled, offsetX, offsetY, offsetZ, count, speed);
+        return new ParticleEffect(enabled, intervalMin, intervalMax, checkPlayers, offsetX, offsetY, offsetZ, count, speed);
     }
 
     public void reload(Plugin plugin) {

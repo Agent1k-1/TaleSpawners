@@ -68,7 +68,7 @@ public final class TaleSpawners extends JavaPlugin {
         this.spawnerTask = new SpawnerTask(spawnerManager, configs, vaultHook)
                 .runTaskTimer(this, 0L, 20L * configs.getCooldown());
         this.particleTask = new ParticleTask(spawnerManager, configs)
-                .runTaskTimer(this, 0L, 2L);
+                .runTaskTimer(this, 0L, 1L);
     }
 
     @Override
