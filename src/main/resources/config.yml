@@ -1,0 +1,52 @@
+settings-config:
+  item:
+    spawner: # название предмета - можете поставить свое
+      name: "&#F1FB39✦ &#F1FB3DМ&#F1FC40о&#F1FC44н&#F0FC48е&#F0FC4Cт&#F0FD4Fн&#F0FD53ы&#F0FD57й &#F0FE5Aд&#F0FE5Eо&#EFFE62ж&#EFFE66д&#EFFF69ь &#EFFF6D"
+      lore:
+        - ""
+        - " &fСпавнер в радиусе &#FF00005 &fблоков"
+        - " &fвыдает рандомное количество монеток"
+        - ""
+      material: SPAWNER
+settings: # настройка параметров спавнера
+  min: 5
+  max: 20
+  cooldown: 5 # задержка через сколько спавнер будет выдавать монеты
+  radius: 5 # радиус выдачи по умолчанию стоит 5 блоков
+  particles:
+    enabled: true
+    offset-x: 0.3
+    offset-y: 0.3
+    offset-z: 0.3
+    count: 5
+    speed: 0.0
+messages: # сообщения плагина
+  give-money:
+    - ""
+    - " &fВы получили &6%money% &fмонет"
+    - " &fс &#F1FB39✦ &#F1FB3DМ&#F1FC40о&#F1FC44н&#F0FC48е&#F0FC4Cт&#F0FD4Fн&#F0FD53ы&#F0FD57й &#F0FE5Aд&#F0FE5Eо&#EFFE62ж&#EFFE66д&#EFFF69ь &#EFFF6D✦"
+    - ""
+  spawner-command:
+    - ""
+    - "&fВыдать предмет &e/spawners give &f(ник) (название предмета) (количество)"
+    - "&fПерезагрузить плагин - &e/spawners reload"
+    - ""
+  spawner-error-permission: "&fНет прав"
+  spawner-gived: "&fпредмет успешно выдан"
+  no-player: "&cИгрок не найден"
+  no-item: "&fПредмет не найден"
+  spawner-spawn:
+    - ""
+    - " &#F1FB39✦ &#F1FB3DМ&#F1FC40о&#F1FC44н&#F0FC48е&#F0FC4Cт&#F0FD4Fн&#F0FD53ы&#F0FD57й &#F0FE5Aд&#F0FE5Eо&#EFFE62ж&#EFFE66д&#EFFF69ь &#EFFF6D✦ &fбыл установлен"
+    - " &fНа координатах &6%spawner_coordinates%"
+    - ""
+  mob-spawner-add:
+    - ""
+    - " &cНет нет нет!"
+    - " &fВ &#F1FB39✦ &#F1FB3DМ&#F1FC40о&#F1FC44н&#F0FC48е&#F0FC4Cт&#F0FD4Fн&#F0FD53ы&#F0FD57й &#F0FE5Aд&#F0FE5Eо&#EFFE62ж&#EFFE66д&#EFFF69ь &#EFFF6D✦ &fнельзя вставить моба"
+    - ""
+  delete-spawner:
+    - ""
+    - "&#F1FB39✦ &#F1FB3DМ&#F1FC40о&#F1FC44н&#F0FC48е&#F0FC4Cт&#F0FD4Fн&#F0FD53ы&#F0FD57й &#F0FE5Aд&#F0FE5Eо&#EFFE62ж&#EFFE66д&#EFFF69ь &#EFFF6D✦"
+    - "&fБыл сломан игроком %player_name%"
+  config-reload: "&aПлагин перезагружен"

@@ -1,0 +1,15 @@
+name: TaleSpawners
+version: '${project.version}'
+main: com.erydevs.TaleSpawners
+api-version: '1.16'
+depend: [ Vault ]
+softdepend: [ PlaceholderAPI ]
+commands:
+  spawners:
+    aliases:
+      - tms
+permissions:
+  spawners.give:
+    default: op
+  config.reload:
+    default: op
